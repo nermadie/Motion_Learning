@@ -1,12 +1,24 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { animate } from 'motion';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrl: './app.css',
 })
 export class App {
-  protected readonly title = signal('Motion_Learning');
+
+  play() {
+    animate(
+      '.box',
+      {
+        x: [0, 300, 0],
+        rotate: [0, 180, 360],
+        scale: [1, 1.3, 1],
+      },
+      {
+        duration: 2,
+      },
+    );
+  }
 }

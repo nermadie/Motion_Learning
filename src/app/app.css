@@ -1,0 +1,14 @@
+.playground{
+    padding: 40px;
+}
+
+button{
+    margin: 20px 0;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background: #7c3aed;
+    border-radius: 16px;
+}
